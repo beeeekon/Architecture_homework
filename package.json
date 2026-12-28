@@ -1,0 +1,35 @@
+{
+  "name": "university-portal",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "copy-webpack-plugin": "^13.0.0",
+    "cross-env": "^10.1.0",
+    "css-loader": "^7.1.5",
+    "fork-ts-checker-webpack-plugin": "^9.1.0",
+    "html-webpack-plugin": "^5.6.3",
+    "mini-css-extract-plugin": "^2.10.2",
+    "react-refresh": "^0.17.0",
+    "react-refresh-typescript": "^2.0.12",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.4",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "webpack": "^5.114.4",
+    "webpack-bundle-analyzer": "^5.1.0",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@services/shell",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--import=tsx webpack serve --config webpack.config.ts"
+  }
+}
